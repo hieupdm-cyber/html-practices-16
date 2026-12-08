@@ -1,16 +1,63 @@
-<h2>Đăng ký tham gia săn lỗi</h2>
-Họ và tên:
-<input type="text" placeholder="Nhập tên"> <br><br>
-Email liên hệ:
-<input type="text" placeholder="Nhập email"> <br><br>
-Mật khẩu hệ thống:
-<input type="text"> <br><br>
-Trình độ của bạn:
-<input type="radio" value="Newbie"> Mới tập chơi
-<input type="radio" value="Pro"> Chuyên nghiệp
-<br><br>
-Kinh nghiệm nền tảng:
-<input type="checkbox" value="Web"> Web
-<input type="checkbox" value="Mobile"> Mobile App
-<br><br>
-<button>Đăng ký ngay</button>
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tham gia săn lỗi</title>
+  <style>
+    legend {
+        font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Đăng ký tham gia săn lỗi</h1>
+
+  <form action="#" method="post">
+    <p>
+      <label for="full-name">Họ và tên:</label><br>
+      <input type="text" id="full-name" name="fullName" placeholder="Nhập tên" required>
+    </p>
+
+    <p>
+      <label for="email">Email liên hệ:</label><br>
+      <input type="email" id="email" name="email" placeholder="Nhập email" required minlength="8">
+    </p>
+
+    <p>
+      <label for="password">Mật khẩu hệ thống:</label><br>
+      <input type="password" id="password" name="password" required>
+    </p>
+
+    <fieldset>
+      <legend>Trình độ của bạn:</legend>
+      <label>
+        <input type="radio" name="level" value="newbie" required>
+        Mới tập chơi
+      </label>
+      <label>
+        <input type="radio" name="level" value="pro">
+        Chuyên nghiệp
+      </label>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Kinh nghiệm nền tảng:</legend>
+      <label>
+        <input type="checkbox" name="platforms" value="web">
+        Web
+      </label>
+      <label>
+        <input type="checkbox" name="platforms" value="mobile">
+        Mobile App
+      </label>
+    </fieldset>
+
+    <br>
+    
+    <button type="submit">Đăng ký ngay</button>
+  </form>
+</body>
+</html>
